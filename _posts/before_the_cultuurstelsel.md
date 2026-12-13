@@ -13,7 +13,7 @@ ogImage:
 
 2026
 
-Watercolour and acrylic with hand embossing on paper, a 5-meter-long chain, a spotlight lamp, and a 98,3 cm aluminium rod
+Watercolour and acrylic with hand embossing on paper, a 5-meter-long chain, a spotlight lamp, an id card-sized photograph and a 98,3 cm aluminium rod
 
 128 x 200 x 35 cm
 
